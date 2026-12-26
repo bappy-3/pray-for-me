@@ -85,7 +85,7 @@ const MAIN_DUAS = [
 const COMPANIONS = [
   {
     name: "Forgiveness",
-    color: "#b9a7ff",
+    color: "#6a4bc0",
     duas: [
       {
         title: "Sayyidul Istighfar",
@@ -109,7 +109,7 @@ const COMPANIONS = [
   },
   {
     name: "Health & Well-being",
-    color: "#7fe0b0",
+    color: "#127a52",
     duas: [
       {
         title: "Well-being of body",
@@ -133,7 +133,7 @@ const COMPANIONS = [
   },
   {
     name: "Happiness & Peace of Mind",
-    color: "#ffd479",
+    color: "#9a6410",
     duas: [
       {
         title: "Relief from worry",
@@ -157,7 +157,7 @@ const COMPANIONS = [
   },
   {
     name: "Wealth & Rizq",
-    color: "#f0b35a",
+    color: "#a4540f",
     duas: [
       {
         title: "Halal sufficiency",
@@ -187,7 +187,7 @@ const COMPANIONS = [
   },
   {
     name: "Knowledge & Productivity",
-    color: "#7fc8ff",
+    color: "#1c66a6",
     duas: [
       {
         title: "Patience",
@@ -211,7 +211,7 @@ const COMPANIONS = [
   },
   {
     name: "Honour & Respect",
-    color: "#ff9fb6",
+    color: "#b0345a",
     duas: [
       {
         title: "All honour is from You",
@@ -235,7 +235,7 @@ const COMPANIONS = [
   },
   {
     name: "Peace for Ummah & Humanity",
-    color: "#8ee6e0",
+    color: "#0c7570",
     duas: [
       {
         title: "Source of peace",
@@ -301,7 +301,7 @@ const dua = (title, ar, en, source, repeat) => ({ title, ar, en, source, repeat 
 COMPANIONS.push(
   {
     name: "Abundant Wealth",
-    color: "#ffe066",
+    color: "#7d6300",
     duas: [
       named(`اللَّهُمَّ أَغْنِ عَبْدَكَ ${NAME_AR} غِنًى وَاسِعًا حَلَالًا، وَبَارِكْ لَهُ فِيهِ، وَاجْعَلْهُ عَوْنًا عَلَى الْخَيْرِ`,
         `O Allah, make Your servant ${NAME} greatly wealthy through lawful means, bless that wealth, and make it a help towards good.`),
@@ -325,7 +325,7 @@ COMPANIONS.push(
   },
   {
     name: "Impact & Service",
-    color: "#9be36d",
+    color: "#3b731d",
     duas: [
       named(`اللَّهُمَّ اجْعَلْ عَبْدَكَ ${NAME_AR} سَبَبًا لِرِزْقِ النَّاسِ وَأَهْلِيهِمْ، وَبَارِكْ فِي مَشَارِيعِهِ، وَانْفَعْ بِهِ خَلْقَكَ`,
         `O Allah, make Your servant ${NAME} a means of work, income and good life for many people and their families, grant great success to every venture, and let Your creation benefit.`),
@@ -345,7 +345,7 @@ COMPANIONS.push(
   },
   {
     name: "Protection for Me & My Family",
-    color: "#ff9f7a",
+    color: "#b84a25",
     duas: [
       named(`اللَّهُمَّ احْفَظْ عَبْدَكَ ${NAME_AR} وَأَهْلَهُ مِنْ كُلِّ سُوءٍ وَمَرَضٍ وَهَمٍّ، وَأَلِّفْ بَيْنَ قُلُوبِهِمْ`,
         `O Allah, protect Your servant ${NAME} and family from every harm, illness, worry and family trouble, and join their hearts in love.`),
