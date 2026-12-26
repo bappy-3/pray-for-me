@@ -294,3 +294,77 @@ MAIN_DUAS.splice(-2, 1, named(
   `اللَّهُمَّ تَقَبَّلِ الدُّعَاءَ لِعَبْدِكَ ${NAME_AR_OF}، وَآتِهِ فِي الدُّنْيَا حَسَنَةً وَفِي الْآخِرَةِ حَسَنَةً`,
   `O Allah, accept these duas for Your servant ${NAME}, and grant good in this world and good in the Hereafter.`
 ));
+
+/* More companions */
+const dua = (title, ar, en, source, repeat) => ({ title, ar, en, source, repeat });
+
+COMPANIONS.push(
+  {
+    name: "Abundant Wealth",
+    color: "#ffe066",
+    duas: [
+      named(`اللَّهُمَّ أَغْنِ عَبْدَكَ ${NAME_AR} غِنًى وَاسِعًا حَلَالًا، وَبَارِكْ لَهُ فِيهِ، وَاجْعَلْهُ عَوْنًا عَلَى الْخَيْرِ`,
+        `O Allah, make Your servant ${NAME} greatly wealthy through lawful means, bless that wealth, and make it a help towards good.`),
+      dua("Increase and blessing",
+        "اللَّهُمَّ أَكْثِرْ مَالِي وَوَلَدِي، وَبَارِكْ لِي فِيمَا أَعْطَيْتَنِي",
+        "O Allah, increase my wealth and my children, and bless me in what You have given me.",
+        "Adapted from the Prophet’s ﷺ dua for Anas, Sahih al-Bukhari 6344"),
+      dua("The best of providers",
+        "وَارْزُقْنَا وَأَنْتَ خَيْرُ الرَّازِقِينَ",
+        "And provide for us; You are the best of providers.",
+        "Quran 5:114"),
+      dua("From Your bounty",
+        "اللَّهُمَّ إِنِّي أَسْأَلُكَ مِنْ فَضْلِكَ وَرَحْمَتِكَ، فَإِنَّهُ لَا يَمْلِكُهَا إِلَّا أَنْتَ",
+        "O Allah, I ask You from Your bounty and mercy, for none possesses them but You.",
+        "al-Mu‘jam al-Kabir of at-Tabarani"),
+      dua("The Bestower",
+        "وَهَبْ لَنَا مِنْ لَدُنْكَ رَحْمَةً ۚ إِنَّكَ أَنْتَ الْوَهَّابُ",
+        "Grant us mercy from Yourself. You are truly the Bestower.",
+        "Quran 3:8")
+    ]
+  },
+  {
+    name: "Impact & Service",
+    color: "#9be36d",
+    duas: [
+      named(`اللَّهُمَّ اجْعَلْ عَبْدَكَ ${NAME_AR} سَبَبًا لِرِزْقِ النَّاسِ وَأَهْلِيهِمْ، وَبَارِكْ فِي مَشَارِيعِهِ، وَانْفَعْ بِهِ خَلْقَكَ`,
+        `O Allah, make Your servant ${NAME} a means of work, income and good life for many people and their families, grant great success to every venture, and let Your creation benefit.`),
+      dua("Deeds that please You",
+        "رَبِّ أَوْزِعْنِي أَنْ أَشْكُرَ نِعْمَتَكَ الَّتِي أَنْعَمْتَ عَلَيَّ وَعَلَىٰ وَالِدَيَّ وَأَنْ أَعْمَلَ صَالِحًا تَرْضَاهُ وَأَدْخِلْنِي بِرَحْمَتِكَ فِي عِبَادِكَ الصَّالِحِينَ",
+        "My Lord, inspire me to be thankful for Your favour upon me and my parents, and to do good that pleases You, and admit me by Your mercy among Your righteous servants.",
+        "Quran 27:19"),
+      dua("Right direction in every venture",
+        "رَبَّنَا آتِنَا مِنْ لَدُنْكَ رَحْمَةً وَهَيِّئْ لَنَا مِنْ أَمْرِنَا رَشَدًا",
+        "Our Lord, grant us mercy from Yourself and guide us rightly in our affair.",
+        "Quran 18:10"),
+      dua("A true beginning and end",
+        "رَبِّ أَدْخِلْنِي مُدْخَلَ صِدْقٍ وَأَخْرِجْنِي مُخْرَجَ صِدْقٍ وَاجْعَلْ لِي مِنْ لَدُنْكَ سُلْطَانًا نَصِيرًا",
+        "My Lord, lead me in truthfully and bring me out truthfully, and grant me from Yourself a supporting strength.",
+        "Quran 17:80")
+    ]
+  },
+  {
+    name: "Protection for Me & My Family",
+    color: "#ff9f7a",
+    duas: [
+      named(`اللَّهُمَّ احْفَظْ عَبْدَكَ ${NAME_AR} وَأَهْلَهُ مِنْ كُلِّ سُوءٍ وَمَرَضٍ وَهَمٍّ، وَأَلِّفْ بَيْنَ قُلُوبِهِمْ`,
+        `O Allah, protect Your servant ${NAME} and family from every harm, illness, worry and family trouble, and join their hearts in love.`),
+      dua("In the name of Allah",
+        "بِسْمِ اللَّهِ الَّذِي لَا يَضُرُّ مَعَ اسْمِهِ شَيْءٌ فِي الْأَرْضِ وَلَا فِي السَّمَاءِ وَهُوَ السَّمِيعُ الْعَلِيمُ",
+        "In the name of Allah, with whose name nothing on earth or in heaven can cause harm; He is the All-Hearing, the All-Knowing.",
+        "Sunan Abi Dawud 5088", 3),
+      dua("Safety for family and wealth",
+        "اللَّهُمَّ إِنِّي أَسْأَلُكَ الْعَفْوَ وَالْعَافِيَةَ فِي دِينِي وَدُنْيَايَ وَأَهْلِي وَمَالِي، اللَّهُمَّ اسْتُرْ عَوْرَاتِي وَآمِنْ رَوْعَاتِي",
+        "O Allah, I ask You for pardon and well-being in my faith, my worldly life, my family and my wealth. O Allah, cover my faults and calm my fears.",
+        "Sunan Abi Dawud 5074"),
+      dua("Keeping every blessing",
+        "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ زَوَالِ نِعْمَتِكَ، وَتَحَوُّلِ عَافِيَتِكَ، وَفُجَاءَةِ نِقْمَتِكَ، وَجَمِيعِ سَخَطِكَ",
+        "O Allah, I seek refuge in You from losing Your blessing, from the loss of well-being You gave, from Your sudden punishment and from all Your displeasure.",
+        "Sahih Muslim 2739"),
+      dua("Joy in the family",
+        "رَبَّنَا هَبْ لَنَا مِنْ أَزْوَاجِنَا وَذُرِّيَّاتِنَا قُرَّةَ أَعْيُنٍ وَاجْعَلْنَا لِلْمُتَّقِينَ إِمَامًا",
+        "Our Lord, grant us spouses and children who are the comfort of our eyes, and make us leaders of the righteous.",
+        "Quran 25:74")
+    ]
+  }
+);

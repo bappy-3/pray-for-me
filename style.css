@@ -101,13 +101,12 @@ main { max-width: 1100px; margin: 0 auto; }
 .source { font-size: 0.75rem; color: var(--accent); margin-top: 0.75rem; opacity: 0.85; }
 
 .grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  display: flex;
+  flex-wrap: wrap;
   gap: 1rem;
 }
-.small { height: 520px; text-align: center; }
+.small { flex: 1 1 300px; min-width: 0; height: 520px; text-align: center; }
 .small .ar { font-size: 1.3rem; line-height: 2.1; }
-.small:last-child { grid-column: 1 / -1; }
 .small .dua { flex: 1; overflow-y: auto; }
 
 .bar { height: 3px; background: var(--line); border-radius: 3px; overflow: hidden; }
