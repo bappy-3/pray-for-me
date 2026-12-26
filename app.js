@@ -9,6 +9,17 @@ const $ = (selector, root = document) => root.querySelector(selector);
 const words = typeof LANG === "undefined" ? {} : LANG;
 const num = text => (words.num ? words.num(text) : String(text));
 
+// Safety: if a count ever reaches the largest number JavaScript holds exactly,
+// that number is written below and the counter starts again from zero.
+const LIMIT = Number.MAX_SAFE_INTEGER;
+function showCount(node, total) {
+  node.textContent = (total % LIMIT).toLocaleString(words.locale);
+  const times = Math.floor(total / LIMIT);
+  if (!times) return;
+  node.kept ||= node.closest(".stats").appendChild(document.createElement("span"));
+  node.kept.textContent = `✓ ${LIMIT.toLocaleString(words.locale)} × ${times.toLocaleString(words.locale)}`;
+}
+
 // Time to read a dua comfortably: longer text stays longer on screen.
 function duration(dua) {
   if (dua.ms) return dua.ms;
@@ -75,7 +86,7 @@ const others = COMPANIONS.map(({ name, color, duas, accept }) => {
 
 function tick() {
   const now = Date.now();
-  $("#rounds").textContent = main.tick(now).toLocaleString(words.locale);
+  showCount($("#rounds"), main.tick(now));
   others.forEach(c => c.tick(now));
 }
 

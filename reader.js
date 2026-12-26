@@ -83,7 +83,7 @@
 
   function tick() {
     const elapsed = Math.max(0, Date.now() - START);
-    $("#khatms").textContent = Math.floor(elapsed / total).toLocaleString(words.locale);
+    showCount($("#khatms"), Math.floor(elapsed / total));
     if (listening) return;
     const i = stepAt(elapsed % total);
     if (i !== shown) show(i);
