@@ -24,7 +24,7 @@
 >
 > *O Allah, I ask You for Your love, the love of those who love You, and deeds that bring me to Your love.* (Jami‘ at-Tirmidhi 3490)
 
-O Allah, forgive Abdullah and family, protect them, give them health and peace, bless them with lawful wealth, and make Abdullah a means of good for many people. Grant peace to the Ummah and to all of humanity. Ameen.
+O Allah, forgive Al Mustafiz and family, protect them, give them health and peace, bless them with lawful wealth, and make Al Mustafiz a means of good for many people. Grant peace to the Ummah and to all of humanity. Ameen.
 
 ## A humble request
 
