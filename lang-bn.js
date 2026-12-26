@@ -5,7 +5,7 @@ const bnNamed = text => ["আপনার নামে", text];
 const LANG = {
   locale: "bn-BD",
   num: bnDigits,
-  listen: "শুনুন 🔊",
+  listen: "শুনুন",
   stop: "শোনা বন্ধ করুন",
   audioError: "অডিও পাওয়া যাচ্ছে না, আবার চেষ্টা করুন",
   ayahTitle: (s, surah, a, total) => bnDigits(`সূরা ${s}, ${LANG.surahs[s - 1]} · আয়াত ${a} / ${total}`),

@@ -103,7 +103,7 @@
     }
   }
 
-  function stop(label = words.listen || "Listen 🔊") {
+  function stop(label = words.listen || "Listen") {
     listening = false;
     clearTimeout(timer);
     audio.onended = null;

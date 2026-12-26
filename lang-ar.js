@@ -23,7 +23,7 @@ const arTitles = {
 const LANG = {
   locale: "ar-EG",
   num: arDigits,
-  listen: "استمع 🔊",
+  listen: "استمع",
   stop: "إيقاف الاستماع",
   audioError: "الصوت غير متاح، حاول مرة أخرى",
   ayahTitle: (s, surah, a, total) => arDigits(`${surah.ar} · الآية ${a} من ${total}`),

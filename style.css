@@ -391,11 +391,10 @@ h3 { font-size: clamp(1.6rem, 4vw, 2.4rem); font-weight: 600; letter-spacing: -0
   border-color: rgba(255, 255, 255, 0.11);
 }
 
-/* the two main companions, side by side */
-main { max-width: 1180px; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 1.5rem; align-content: start; }
-main > * { grid-column: 1 / -1; }
-#main, #quran { height: 660px; min-height: 0; width: 100%; max-width: 820px; margin: 0 auto; }
-#quran { margin-top: 2.5rem; }
+/* the two big companions, one above the other */
+main { max-width: 1120px; }
+#quran, #main { width: 100%; max-width: none; height: 660px; min-height: 0; margin: 0 auto; }
+#main { margin-top: 3rem; }
 #main .dua, #quran .dua {
   flex: 1;
   min-height: 0;
@@ -411,13 +410,6 @@ main > * { grid-column: 1 / -1; }
 .hero .dua > :last-child { margin-bottom: auto; }
 .hero .ar { font-size: clamp(1.7rem, 3vw, 2.1rem); }
 .lantern { width: 90px; height: 90px; flex-shrink: 0; }
-
-@media (min-width: 1000px) {
-  #main { grid-area: 1 / 1; max-width: none; }
-  #quran { grid-area: 1 / 2; max-width: none; margin-top: 0; }
-  main > .controls { grid-area: 2 / 1 / 3 / -1; }
-  main > .stats { grid-area: 3 / 1 / 4 / -1; }
-}
 
 /* a slow ring of light around them */
 @property --turn { syntax: "<angle>"; inherits: false; initial-value: 0deg; }
