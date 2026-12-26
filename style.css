@@ -149,3 +149,9 @@ footer { margin-top: 2.5rem; color: var(--muted); font-size: 0.9rem; }
 
 #quran { margin-top: 2.5rem; min-height: 0; }
 #quran .dua { max-height: 60vh; overflow-y: auto; justify-content: flex-start; }
+
+.request { max-width: 780px; margin: 0 auto; padding: 2rem 1.5rem; gap: 0.9rem; border-color: #ffd47966; }
+.request h2 { font-size: 1.35rem; font-weight: 500; color: var(--text); }
+.request h2 strong { color: var(--accent); }
+.dua-request { color: var(--text); font-style: italic; }
+.note { margin-top: 1.25rem; }
