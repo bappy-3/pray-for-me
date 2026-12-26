@@ -155,3 +155,11 @@ footer { margin-top: 2.5rem; color: var(--muted); font-size: 0.9rem; }
 .request h2 strong { color: var(--accent); }
 .dua-request { color: var(--text); font-style: italic; }
 .note { margin-top: 1.25rem; }
+
+.languages { display: flex; justify-content: center; gap: 1.25rem; margin-top: 1rem; }
+.languages a { color: var(--accent); text-decoration: none; }
+.languages a:hover, .languages a:focus-visible { text-decoration: underline; }
+.dot { margin-right: 0; margin-inline-end: 0.5rem; }
+html:lang(ar) body { font-family: Amiri, "Geeza Pro", serif; font-size: 1.1rem; }
+html:lang(bn) body { font-family: "Hind Siliguri", "Bangla Sangam MN", sans-serif; }
+html:lang(ar) .label, html:lang(bn) .label, html:lang(ar) h1 { letter-spacing: 0; }

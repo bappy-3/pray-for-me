@@ -5,8 +5,13 @@ const START = new Date("2026-12-26T00:00:00+06:00").getTime();
 
 const $ = (selector, root = document) => root.querySelector(selector);
 
+// The Arabic and Bengali pages define LANG; the English page does not.
+const words = typeof LANG === "undefined" ? {} : LANG;
+const num = text => (words.num ? words.num(text) : String(text));
+
 // Time to read a dua comfortably: longer text stays longer on screen.
 function duration(dua) {
+  if (dua.ms) return dua.ms;
   const length = dua.ar ? dua.ar.length * 110 : dua.en.length * 70;
   return Math.min(60000, Math.max(9000, length));
 }
@@ -27,7 +32,7 @@ function createCompanion(element, duas) {
   let shown = null;
 
   function show(step) {
-    $(".title", element).textContent = step.title;
+    $(".title", element).textContent = num(step.title);
 
     for (const field of ["ar", "tr", "en", "source"]) {
       const node = $("." + field, element);
@@ -69,7 +74,7 @@ const others = COMPANIONS.map(({ name, color, duas }) => {
 
 function tick() {
   const now = Date.now();
-  $("#rounds").textContent = main.tick(now).toLocaleString();
+  $("#rounds").textContent = main.tick(now).toLocaleString(words.locale);
   others.forEach(c => c.tick(now));
 }
 
@@ -79,9 +84,9 @@ setInterval(tick, 200);
 // localStorage can be blocked (private mode); counting then lasts for this visit only.
 let ameens = 0;
 try { ameens = Number(localStorage.getItem("ameens")) || 0; } catch {}
-$("#ameens").textContent = ameens;
+$("#ameens").textContent = num(ameens);
 
 $("#ameen").addEventListener("click", () => {
-  $("#ameens").textContent = ++ameens;
+  $("#ameens").textContent = num(++ameens);
   try { localStorage.setItem("ameens", ameens); } catch {}
 });

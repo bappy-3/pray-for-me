@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>رفيق الدعاء · عبد الله المستفيض بابي</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🤲</text></svg>">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="stars" aria-hidden="true"></div>
+
+  <header>
+    <p class="bismillah" lang="ar" dir="rtl">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</p>
+    <h1>رفيق الدعاء</h1>
+    <p>ندعو لـ <strong>عبد الله المستفيض بابي</strong>، وبالسلام للجميع</p>
+  </header>
+
+  <main>
+    <section class="hero card" id="main">
+      <div class="lantern" aria-hidden="true"><span></span></div>
+      <p class="label">الرفيق الرئيسي</p>
+      <h2 class="title"></h2>
+      <div class="dua">
+        <p class="ar" lang="ar" dir="rtl"></p>
+        <p class="tr"></p>
+        <p class="en"></p>
+        <p class="source"></p>
+        <p class="for">اللهم تقبّل هذا لعبدك عبد الله المستفيض بابي. آمين.</p>
+      </div>
+      <div class="bar"><i></i></div>
+    </section>
+
+    <div class="controls">
+      <button id="ameen" type="button">آمين 🤲</button>
+    </div>
+    <p class="stats">
+      <span>ليلًا ونهارًا منذ ٢٦ ديسمبر ٢٠٢٦</span>
+      <span><b id="rounds">0</b> دورة كاملة للرفيق الرئيسي</span>
+      <span><b id="ameens">0</b> آمين</span>
+    </p>
+
+    <section class="hero card" id="quran">
+      <p class="label">رفيق القرآن</p>
+      <h2 class="title"></h2>
+      <div class="dua">
+        <p class="ar" lang="ar" dir="rtl"></p>
+        <p class="en"></p>
+        <p class="source"></p>
+        <p class="for">اللهم بكل حرف يُتلى من هذا القرآن تقبّل عبدك عبد الله المستفيض بابي، وارزقه الفلاح في الدنيا والآخرة، وارزقه حبك. آمين.</p>
+      </div>
+      <div class="bar"><i></i></div>
+      <p class="stats"><span><b id="through"></b> من هذه الختمة</span><span><b id="khatms">0</b> ختمة كاملة</span></p>
+      <div class="controls"><button id="listen" type="button">استمع 🔊</button></div>
+    </section>
+
+    <h3>يدعون معًا في الوقت نفسه</h3>
+    <div class="grid" id="grid"></div>
+  </main>
+
+  <template id="companion">
+    <section class="card small">
+      <p class="label"><span class="dot"></span><span class="name"></span></p>
+      <h2 class="title"></h2>
+      <div class="dua">
+        <p class="ar" lang="ar" dir="rtl"></p>
+        <p class="en"></p>
+        <p class="source"></p>
+        <p class="for">اللهم تقبّل هذا لعبدك عبد الله المستفيض بابي. آمين.</p>
+      </div>
+      <div class="bar"><i></i></div>
+    </section>
+  </template>
+
+  <footer>
+    <section class="card request">
+      <p class="label">رجاء متواضع</p>
+      <h2>أيها الزائر الكريم، ادعُ من فضلك لـ<br><strong>عبد الله المستفيض بابي</strong></h2>
+      <p>أيًّا كنت، إن كنت تقرأ هذا الآن، فلا تنسَ عبد الله من دعائك، اليوم وكلما تذكرت.</p>
+      <p class="dua-request">غفر الله لعبد الله وأحبه وحفظه وأهله، ورزقه الفلاح في الدنيا والآخرة. آمين.</p>
+      <p class="source">«مَنْ دَعَا لِأَخِيهِ بِظَهْرِ الْغَيْبِ قَالَ الْمَلَكُ الْمُوَكَّلُ بِهِ: آمِينَ وَلَكَ بِمِثْلٍ» (صحيح مسلم ٢٧٣٢)</p>
+    </section>
+    <p class="note">اقرأ معنا وقل <em>آمين</em>. ودعاؤك أنت من قلبك هو الأهم.</p>
+    <nav class="languages"><a href="index.html" lang="en">English</a><a href="ar.html" lang="ar">العربية</a><a href="bn.html" lang="bn">বাংলা</a></nav>
+  </footer>
+
+  <script src="duas.js"></script>
+  <script src="lang-ar.js"></script>
+  <script src="lang.js"></script>
+  <script src="app.js"></script>
+  <script src="quran-data.js"></script>
+  <script src="reader.js"></script>
+</body>
+</html>

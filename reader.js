@@ -19,14 +19,25 @@
     en: "Our Lord, give us good in this world and good in the Hereafter, and protect us from the punishment of the Fire.",
     source: "Quran 2:201"
   };
+  if (words.num) {
+    localize(loveDua);
+    localize(successDua, "Quran success");
+    localize(bothWorlds);
+  }
   const duas = [successDua, loveDua, bothWorlds];
 
   const steps = [];
   let number = 0; // ayah number across the whole Quran, 1 to 6236
   QURAN.forEach((surah, s) => {
     surah.ayahs.forEach(([ar, en], a) => steps.push({
-      title: `Surah ${s + 1}, ${surah.name} · ayah ${a + 1} of ${surah.ayahs.length}`,
-      ar, en, source: `Quran ${s + 1}:${a + 1}`, number: ++number
+      title: words.ayahTitle
+        ? words.ayahTitle(s + 1, surah, a + 1, surah.ayahs.length)
+        : `Surah ${s + 1}, ${surah.name} · ayah ${a + 1} of ${surah.ayahs.length}`,
+      ar,
+      // Bengali loads its own translation; Arabic needs none.
+      en: typeof QURAN_TRANSLATION !== "undefined" ? QURAN_TRANSLATION[number] : words.num ? "" : en,
+      source: words.num ? words.num(`${s + 1}:${a + 1}`) : `Quran ${s + 1}:${a + 1}`,
+      number: ++number
     }));
     steps.push(duas[s % duas.length]);
   });
@@ -49,9 +60,11 @@
     const step = steps[i];
     shown = i;
     for (const field of ["title", "ar", "en", "source"]) {
-      $("." + field, card).textContent = step[field];
+      const node = $("." + field, card);
+      node.textContent = step[field];
+      node.hidden = !step[field];
     }
-    $("#through").textContent = ((i / steps.length) * 100).toFixed(1) + "%";
+    $("#through").textContent = num(((i / steps.length) * 100).toFixed(1)) + "%";
     bar.style.width = (i / steps.length) * 100 + "%";
     box.scrollTop = 0;
   }
@@ -70,7 +83,7 @@
 
   function tick() {
     const elapsed = Math.max(0, Date.now() - START);
-    $("#khatms").textContent = Math.floor(elapsed / total).toLocaleString();
+    $("#khatms").textContent = Math.floor(elapsed / total).toLocaleString(words.locale);
     if (listening) return;
     const i = stepAt(elapsed % total);
     if (i !== shown) show(i);
@@ -84,13 +97,13 @@
     if (step.number) {
       audio.src = `https://cdn.islamic.network/quran/audio/128/ar.alafasy/${step.number}.mp3`;
       audio.onended = next;
-      audio.play().catch(() => stop("Audio unavailable, try again"));
+      audio.play().catch(() => stop(words.audioError || "Audio unavailable, try again"));
     } else {
       timer = setTimeout(next, Math.max(9000, step.ar.length * 110));
     }
   }
 
-  function stop(label = "Listen 🔊") {
+  function stop(label = words.listen || "Listen 🔊") {
     listening = false;
     clearTimeout(timer);
     audio.onended = null;
@@ -103,7 +116,7 @@
   button.addEventListener("click", () => {
     if (listening) return stop();
     listening = true;
-    button.textContent = "Stop listening";
+    button.textContent = words.stop || "Stop listening";
     recite(shown);
   });
 
