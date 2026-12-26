@@ -6,6 +6,8 @@
 
 **Making dua for Abdullah Al Mustafiz Bappy, and for peace for everyone**
 
+### [Visit on Vercel](https://pray-for-al.vercel.app/) · [Visit on GitHub Pages](https://bappy-3.github.io/pray-for-me/)
+
 </div>
 
 ---
@@ -37,12 +39,6 @@ Dear reader, please keep **Abdullah Al Mustafiz Bappy** in your prayers.
 - **Quran companion:** the whole Quran from start to finish, again and again, with duas after every surah and an option to listen
 - **Dua companion:** praise, salawat, istighfar, Ism-ul-Azam, the dua of Yunus, Al-Fatihah and the last two verses of Al-Baqarah
 - **Ten more companions:** praying at the same time for forgiveness, health, peace of mind, rizq, knowledge and productivity, honour, the Ummah and humanity, wealth, service to others and family protection
-
-## Run it
-
-It is plain HTML, CSS and JavaScript with nothing to build. Open `index.html` in a browser, or import this repository into [Vercel](https://vercel.com) and press **Deploy**.
-
-To add or change a dua, edit `duas.js`.
 
 ## Credits
 
