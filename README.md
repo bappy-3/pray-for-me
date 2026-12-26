@@ -36,7 +36,7 @@ Dear reader, please keep **Abdullah Al Mustafiz Bappy** in your prayers.
 
 - **Quran companion:** the whole Quran from start to finish, again and again, with duas after every surah and an option to listen
 - **Dua companion:** praise, salawat, istighfar, Ism-ul-Azam, the dua of Yunus, Al-Fatihah and the last two verses of Al-Baqarah
-- **Ten more companions:** praying at the same time for forgiveness, health, peace of mind, rizq, patience, honour, the Ummah and humanity, wealth, service to others and family protection
+- **Ten more companions:** praying at the same time for forgiveness, health, peace of mind, rizq, knowledge and productivity, honour, the Ummah and humanity, wealth, service to others and family protection
 
 ## Run it
 

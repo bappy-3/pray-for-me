@@ -25,5 +25,8 @@ function localize(dua, key = dua.title, meaning = LANG.duas[key]) {
     if (dua.title === "In your name") localize(dua, "named", LANG.named[named++]);
     else localize(dua);
   });
-  COMPANIONS.forEach((companion, i) => { companion.name = LANG.companions[i]; });
+  COMPANIONS.forEach((companion, i) => {
+    companion.name = LANG.companions[i];
+    if (companion.accept) companion.accept = LANG.peaceAccept;
+  });
 }

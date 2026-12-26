@@ -186,7 +186,7 @@ const COMPANIONS = [
     ]
   },
   {
-    name: "Patience & Productivity",
+    name: "Knowledge & Productivity",
     color: "#7fc8ff",
     duas: [
       {
@@ -285,8 +285,8 @@ const named = (ar, en) => ({ title: "In your name", ar, en, source: "A personal 
     `O Allah, bless the time and work of Your servant ${NAME}, and grant patience.`),
   named(`اللَّهُمَّ أَعِزَّ عَبْدَكَ ${NAME_AR}، وَارْفَعْ قَدْرَهُ`,
     `O Allah, honour Your servant ${NAME} and raise Your servant in rank.`),
-  named(`اللَّهُمَّ اجْعَلْ عَبْدَكَ ${NAME_AR} سَبَبًا لِلسَّلَامِ، وَانْشُرِ السَّلَامَ فِي الْأَرْضِ`,
-    `O Allah, make Your servant ${NAME} a means of peace, and spread peace across the earth.`)
+  named(`اللَّهُمَّ أَنْزِلِ السَّلَامَ عَلَىٰ عَبْدِكَ ${NAME_AR_OF}، وَعَلَىٰ أُمَّةِ مُحَمَّدٍ، وَعَلَى النَّاسِ أَجْمَعِينَ، وَاجْعَلْ عَبْدَكَ سَبَبًا لِلسَّلَامِ`,
+    `O Allah, grant peace to Your servant ${NAME}, to the Muslim Ummah and to all humanity, and make Your servant a means of that peace.`)
 ].forEach((dua, i) => COMPANIONS[i].duas.unshift(dua));
 
 // The main companion keeps praise and salawat first, so this replaces the earlier personal dua.
@@ -368,3 +368,21 @@ COMPANIONS.push(
     ]
   }
 );
+
+/* Knowledge, inside the Knowledge & Productivity companion */
+COMPANIONS[4].duas.push(
+  { ...named(`اللَّهُمَّ ارْزُقْ عَبْدَكَ ${NAME_AR} عِلْمًا نَافِعًا وَفَهْمًا وَحِفْظًا، وَانْفَعْ بِعِلْمِهِ النَّاسَ`,
+    `O Allah, grant Your servant ${NAME} beneficial knowledge, understanding and a strong memory, and let people benefit from that knowledge.`),
+    title: "Knowledge in your name" },
+  dua("Benefit from knowledge",
+    "اللَّهُمَّ انْفَعْنِي بِمَا عَلَّمْتَنِي، وَعَلِّمْنِي مَا يَنْفَعُنِي، وَزِدْنِي عِلْمًا",
+    "O Allah, benefit me through what You have taught me, teach me what will benefit me, and increase me in knowledge.",
+    "Jami‘ at-Tirmidhi 3599"),
+  dua("Refuge from useless knowledge",
+    "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ عِلْمٍ لَا يَنْفَعُ، وَمِنْ قَلْبٍ لَا يَخْشَعُ، وَمِنْ نَفْسٍ لَا تَشْبَعُ، وَمِنْ دَعْوَةٍ لَا يُسْتَجَابُ لَهَا",
+    "O Allah, I seek refuge in You from knowledge that does not benefit, a heart that is not humble, a soul that is never satisfied and a dua that is not answered.",
+    "Sahih Muslim 2722")
+);
+
+/* The peace companion's closing line covers everyone, not one name. */
+COMPANIONS[6].accept = `O Allah, accept this for ${NAME}, for the Muslim Ummah and for all humanity. Ameen.`;

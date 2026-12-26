@@ -64,10 +64,11 @@ function createCompanion(element, duas) {
 
 const main = createCompanion($("#main"), MAIN_DUAS);
 
-const others = COMPANIONS.map(({ name, color, duas }) => {
+const others = COMPANIONS.map(({ name, color, duas, accept }) => {
   const card = $("#companion").content.firstElementChild.cloneNode(true);
   card.style.setProperty("--accent", color);
   $(".name", card).textContent = name;
+  if (accept) $(".for", card).textContent = accept;
   $("#grid").append(card);
   return createCompanion(card, duas);
 });

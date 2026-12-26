@@ -17,17 +17,20 @@ const arTitles = {
   "Right direction in every venture": "الرشد في كل أمر", "A true beginning and end": "مدخل صدق ومخرج صدق",
   "In the name of Allah": "بسم الله", "Safety for family and wealth": "حفظ الأهل والمال", "Keeping every blessing": "دوام النعمة",
   "Joy in the family": "قرة الأعين", "Asking for Allah’s love": "سؤال حب الله", "Success in both worlds": "الفلاح في الدارين",
+  "Knowledge in your name": "العلم باسمك", "Benefit from knowledge": "العلم النافع",
+  "Refuge from useless knowledge": "الاستعاذة من علم لا ينفع",
   "Quran success": "باسمك"
 };
 
 const LANG = {
   locale: "ar-EG",
+  peaceAccept: "اللهم تقبّل هذا لعبدك عبد الله المستفيض بابي، ولأمة محمد ﷺ، وللناس أجمعين. آمين.",
   num: arDigits,
   listen: "استمع",
   stop: "إيقاف الاستماع",
   audioError: "الصوت غير متاح، حاول مرة أخرى",
   ayahTitle: (s, surah, a, total) => arDigits(`${surah.ar} · الآية ${a} من ${total}`),
-  companions: ["المغفرة", "الصحة والعافية", "السعادة وراحة البال", "المال والرزق", "الصبر والإنتاج",
+  companions: ["المغفرة", "الصحة والعافية", "السعادة وراحة البال", "المال والرزق", "العلم والإنتاج",
     "العزة والاحترام", "السلام للأمة والإنسانية", "الغنى الواسع", "النفع وخدمة الناس", "حفظي وحفظ أسرتي"],
   sources: [["Adapted from the Prophet’s ﷺ dua for Anas, ", "مقتبس من دعاء النبي ﷺ لأنس، "], ["A personal dua", "دعاء شخصي"],
     ["Quran", "القرآن"], ["Sahih al-Bukhari", "صحيح البخاري"], ["Sahih Muslim", "صحيح مسلم"], ["Sunan an-Nasa’i", "سنن النسائي"],

@@ -429,7 +429,7 @@ main { max-width: 1120px; }
 .title { font-weight: 500; letter-spacing: -0.01em; }
 .label { display: inline-block; align-self: center; padding: 0.25rem 0.9rem; border-radius: 999px; background: rgba(255, 255, 255, 0.06); }
 
-.small { height: 500px; border-radius: 28px; transition: transform 0.3s, box-shadow 0.3s, border-color 0.3s; }
+.small { height: 580px; border-radius: 28px; transition: transform 0.3s, box-shadow 0.3s, border-color 0.3s; }
 .small::before { height: 190px; opacity: 0.28; }
 .small:hover { transform: translateY(-8px); border-color: var(--accent); box-shadow: 0 26px 60px rgba(0, 0, 0, 0.55), 0 0 34px -8px var(--accent); }
 
