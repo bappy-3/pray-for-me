@@ -146,3 +146,6 @@ footer { margin-top: 2.5rem; color: var(--muted); font-size: 0.9rem; }
 }
 
 .for { font-size: 0.85rem; color: var(--text); margin-top: 0.75rem; }
+
+#quran { margin-top: 2.5rem; min-height: 0; }
+#quran .dua { max-height: 60vh; overflow-y: auto; justify-content: flex-start; }
