@@ -1,0 +1,149 @@
+:root {
+  --bg: #0b1026;
+  --card: rgba(255, 255, 255, 0.05);
+  --line: rgba(255, 255, 255, 0.1);
+  --text: #eef0ff;
+  --muted: #a4a9cc;
+  --accent: #ffd479;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  min-height: 100vh;
+  background: radial-gradient(ellipse at top, #1d2457 0%, var(--bg) 60%) fixed;
+  color: var(--text);
+  font: 16px/1.6 system-ui, -apple-system, "Segoe UI", sans-serif;
+  padding: 2rem 1rem;
+}
+
+.stars {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  background-image:
+    radial-gradient(1px 1px at 20px 30px, #fff, transparent),
+    radial-gradient(1px 1px at 90px 140px, #fff8, transparent),
+    radial-gradient(1.5px 1.5px at 160px 60px, #fffb, transparent);
+  background-size: 210px 190px;
+  opacity: 0.45;
+}
+
+header, footer { text-align: center; }
+header { margin-bottom: 2rem; }
+header p { color: var(--muted); }
+header strong { color: var(--accent); }
+header .bismillah { font-size: 1.7rem; color: var(--text); }
+h1 { font-size: 2rem; letter-spacing: 0.02em; }
+h3 { text-align: center; margin: 2.5rem 0 1rem; font-weight: 500; color: var(--muted); }
+
+main { max-width: 1100px; margin: 0 auto; }
+
+.card {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+
+.hero { max-width: 780px; margin: 0 auto; text-align: center; min-height: 460px; }
+.hero .dua { flex: 1; display: flex; flex-direction: column; justify-content: center; }
+
+.lantern {
+  width: 90px;
+  height: 90px;
+  margin: 0 auto;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  background: radial-gradient(circle, #ffd47944, transparent 70%);
+  animation: breathe 5s ease-in-out infinite;
+}
+.lantern span {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 35% 35%, #fff, #ffd479 55%, #e89b3c);
+  box-shadow: 0 0 40px 10px #ffd47966;
+}
+
+.label {
+  font-size: 0.75rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+.title { font-size: 1.05rem; font-weight: 600; }
+
+.dot {
+  display: inline-block;
+  width: 9px;
+  height: 9px;
+  margin-right: 0.5rem;
+  border-radius: 50%;
+  background: var(--accent);
+  box-shadow: 0 0 10px 2px var(--accent);
+  animation: breathe 3s ease-in-out infinite;
+}
+
+.ar {
+  font-family: Amiri, "Geeza Pro", "Traditional Arabic", serif;
+  font-size: 1.5rem;
+  line-height: 2.3;
+  text-align: center;
+}
+.hero .ar { font-size: 2rem; }
+.tr { font-style: italic; color: #d5d8f5; margin-top: 0.75rem; }
+.en { color: var(--muted); margin-top: 0.75rem; }
+.source { font-size: 0.75rem; color: var(--accent); margin-top: 0.75rem; opacity: 0.85; }
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 1rem;
+}
+.small { height: 520px; text-align: center; }
+.small .ar { font-size: 1.3rem; line-height: 2.1; }
+.small:last-child { grid-column: 1 / -1; }
+.small .dua { flex: 1; overflow-y: auto; }
+
+.bar { height: 3px; background: var(--line); border-radius: 3px; overflow: hidden; }
+.bar i { display: block; height: 100%; width: 0; background: var(--accent); }
+
+.controls { display: flex; justify-content: center; gap: 0.75rem; margin-top: 1.25rem; }
+button {
+  font: inherit;
+  color: var(--text);
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  padding: 0.5rem 1.5rem;
+  cursor: pointer;
+}
+button:hover, button:focus-visible { border-color: var(--accent); }
+
+.stats {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.25rem 1.5rem;
+  margin-top: 0.75rem;
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+
+footer { margin-top: 2.5rem; color: var(--muted); font-size: 0.9rem; }
+
+.fade { animation: fade 0.8s ease; }
+@keyframes fade { from { opacity: 0; transform: translateY(6px); } }
+@keyframes breathe { 50% { transform: scale(1.12); opacity: 0.8; } }
+
+
+@media (prefers-reduced-motion: reduce) {
+  * { animation: none !important; }
+}
+
+.for { font-size: 0.85rem; color: var(--text); margin-top: 0.75rem; }

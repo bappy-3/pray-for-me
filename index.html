@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dua Companion · Abdullah Al Mustafiz Bappy</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="stars" aria-hidden="true"></div>
+
+  <header>
+    <p class="bismillah" lang="ar" dir="rtl">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</p>
+    <h1>Dua Companion</h1>
+    <p>Making dua for <strong>Abdullah Al Mustafiz Bappy</strong>, and for peace for everyone</p>
+  </header>
+
+  <main>
+    <section class="hero card" id="main">
+      <div class="lantern" aria-hidden="true"><span></span></div>
+      <p class="label">Main companion</p>
+      <h2 class="title"></h2>
+      <div class="dua">
+        <p class="ar" lang="ar" dir="rtl"></p>
+        <p class="tr"></p>
+        <p class="en"></p>
+        <p class="source"></p>
+        <p class="for">O Allah, accept this for Abdullah Al Mustafiz Bappy.</p>
+      </div>
+      <div class="bar"><i></i></div>
+    </section>
+
+    <div class="controls">
+      <button id="ameen" type="button">Ameen 🤲</button>
+    </div>
+    <p class="stats">
+      <span>Day and night since 26 December 2026</span>
+      <span><b id="rounds">0</b> full rounds of the main cycle</span>
+      <span><b id="ameens">0</b> Ameen</span>
+    </p>
+
+    <h3>Praying together, at the same time</h3>
+    <div class="grid" id="grid"></div>
+  </main>
+
+  <template id="companion">
+    <section class="card small">
+      <p class="label"><span class="dot"></span><span class="name"></span></p>
+      <h2 class="title"></h2>
+      <div class="dua">
+        <p class="ar" lang="ar" dir="rtl"></p>
+        <p class="en"></p>
+        <p class="source"></p>
+        <p class="for">O Allah, accept this for Abdullah Al Mustafiz Bappy.</p>
+      </div>
+      <div class="bar"><i></i></div>
+    </section>
+  </template>
+
+  <footer>
+    <p>Read along and say <em>Ameen</em>. Your own dua, from your own heart, matters most.</p>
+  </footer>
+
+  <script src="duas.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
